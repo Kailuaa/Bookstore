@@ -3,6 +3,10 @@ import renderCart from "../pages/render-cart";
 import renderAbout from "../pages/render-about";
 import { ROUTES } from "../../router/routes";
 import { books } from "../../data/books";
+import mapCartItems from "../../utils/map-cart-items";
+import { getCart } from "../../store/cart";
+import { getCartCount } from "../../store/get-cart-count";
+import getCartTotal from "../../store/get-cart-total";
 
 export default function renderPage(): void {
   const main = document.querySelector("main");
@@ -20,7 +24,11 @@ export default function renderPage(): void {
       page = renderCatalog(books);
       break;
     case ROUTES.CART:
-      page = renderCart();
+      page = renderCart(
+        mapCartItems(getCart(), books),
+        getCartCount(),
+        getCartTotal(),
+      );
       break;
     default:
       page = document.createElement("p");
