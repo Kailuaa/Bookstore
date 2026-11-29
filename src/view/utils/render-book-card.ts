@@ -1,4 +1,6 @@
+import { addToCart } from "../../store/cart";
 import type IBook from "../../types/book";
+import updateCartCount from "./update-cart-count";
 
 export default function renderBookCard(book: IBook): HTMLElement {
   const card = document.createElement("article");
@@ -35,6 +37,17 @@ export default function renderBookCard(book: IBook): HTMLElement {
   addToCartButton.type = "button";
   addToCartButton.classList.add("book-card__button");
   addToCartButton.textContent = "Add to cart";
+
+  addToCartButton.addEventListener("click", () => {
+    const isAdded = addToCart(book.id);
+
+    if (!isAdded) {
+      alert("Unable to add more copies of this book");
+      return;
+    }
+
+    updateCartCount();
+  });
 
   bottom.append(price, addToCartButton);
   info.append(infoTitle, infoAuthor, bottom);

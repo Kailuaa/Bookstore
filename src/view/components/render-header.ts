@@ -1,5 +1,6 @@
 import { handleLinkClick } from "../../router/handle-link-click";
 import { ROUTES } from "../../router/routes";
+import { getCartCount } from "../../store/get-cart-count";
 
 export default function renderHeader(): HTMLElement {
   const header = document.createElement("header");
@@ -35,6 +36,11 @@ export default function renderHeader(): HTMLElement {
     a.addEventListener("click", (event) => {
       handleLinkClick(event, link.path);
     });
+
+    if (link.path === ROUTES.CART) {
+      a.classList.add("header__cart-link");
+      a.textContent = `Cart (${getCartCount()})`;
+    }
 
     nav.append(a);
   });
