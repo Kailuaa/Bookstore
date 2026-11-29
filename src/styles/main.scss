@@ -6,6 +6,9 @@
 @use "components/footer";
 @use "components/button";
 @use "components/book-card";
+@use "components/cart-item";
+@use "components/cart-summary";
+@use "components/empty-cart";
 
 @use "pages/about";
 @use "pages/catalog";
