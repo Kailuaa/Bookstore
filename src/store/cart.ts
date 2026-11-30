@@ -1,7 +1,8 @@
 import { books } from "../data/books";
-import type ICartItem from "../types/cart";
+import type ICartItem from "../types/cart-item";
+import { saveCart, loadCart } from "./cart-storage";
 
-let cart: ICartItem[] = [];
+let cart: ICartItem[] = loadCart();
 
 export function getCart(): ICartItem[] {
   return cart.map((item) => ({ ...item }));
@@ -23,6 +24,7 @@ export function addToCart(bookId: number): boolean {
     cart.push({ bookId: bookId, quantity: 1 });
   }
 
+  saveCart(cart);
   return true;
 }
 
@@ -33,9 +35,11 @@ export function removeFromCart(bookId: number): boolean {
 
   cart = newCart;
 
+  saveCart(cart);
   return true;
 }
 
 export function clearCart(): void {
   cart = [];
+  saveCart(cart);
 }
