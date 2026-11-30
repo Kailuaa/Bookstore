@@ -1,0 +1,60 @@
+# Team Project and Interview — Bookstore
+
+## Participant
+
+- Name: Katrin
+- GitHub: Kailuaa
+- Project format: Individual development
+- Interview partner: None
+
+## Project Description
+
+Bookstore is a single-page online bookstore application built with Vanilla TypeScript.
+
+The application allows users to browse a catalog of 20 books, manage their shopping cart, calculate the total order price, and complete simulated purchases.
+
+The shopping cart is persisted using localStorage.
+
+## Personal Contribution
+
+- Project planning and task decomposition.
+- GitHub Projects board management.
+- Development environment configuration.
+- Application architecture design.
+- Client-side SPA routing using the History API.
+- Book catalog implementation.
+- Shopping cart state management.
+- Cart persistence using localStorage.
+- Checkout functionality and stock validation.
+- DOM rendering and responsive styling.
+- Unit and integration testing.
+- ESLint, Prettier, Husky, and lint-staged configuration.
+- GitHub Actions CI configuration.
+- Netlify deployment.
+- Project documentation.
+
+## Development Workflow
+
+The project was developed using GitHub Issues, a Kanban board, dedicated branches, conventional commits, pull requests, automated checks, and deployment previews.
+
+## Technology Stack
+
+- TypeScript
+- HTML5
+- SCSS
+- Vite
+- Vitest
+- jsdom
+- ESLint
+- Prettier
+- Husky
+- lint-staged
+- GitHub Actions
+- Netlify
+
+## Project Links
+
+- Live application: https://bookstorestore.netlify.app/
+- GitHub repository: https://github.com/Kailuaa/Bookstore
+- Project board: https://github.com/users/Kailuaa/projects/1
+- Interview recording: to be added
