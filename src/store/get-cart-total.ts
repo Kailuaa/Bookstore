@@ -1,7 +1,7 @@
 import { books } from "../data/books";
 import { getCart } from "./cart";
 
-export function getCartTotal(): number {
+export default function getCartTotal(): number {
   const cart = getCart();
 
   return cart.reduce((acc, el) => {

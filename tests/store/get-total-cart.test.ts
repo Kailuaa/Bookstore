@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from "vitest";
 import { getCart } from "../../src/store/cart";
-import { getCartTotal } from "../../src/store/get-cart-total";
+import getCartTotal from "../../src/store/get-cart-total";
 
 vi.mock("../../src/data/books", () => ({
   books: [
