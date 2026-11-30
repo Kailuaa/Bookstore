@@ -1,3 +1,7 @@
+import checkout from "../../store/checkout";
+import updateCartCount from "../utils/update-cart-count";
+import renderPage from "../utils/render-page";
+
 export default function renderCartSummary(
   quantity: number,
   total: number,
@@ -37,6 +41,20 @@ export default function renderCartSummary(
   checkoutButton.classList.add("cart-summary__checkout");
   checkoutButton.type = "button";
   checkoutButton.textContent = "Proceed to checkout";
+
+  checkoutButton.addEventListener("click", () => {
+    const isSuccessful = checkout();
+
+    if (!isSuccessful) {
+      alert("Unable to complete your order");
+      return;
+    }
+
+    updateCartCount();
+    renderPage();
+
+    alert("Your order has been successfully placed!");
+  });
 
   summaryTotal.append(infoTotal, countTotal);
   cartSummary.append(cartTitle, summaryCount, summaryTotal, checkoutButton);
