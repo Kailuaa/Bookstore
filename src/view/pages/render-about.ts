@@ -65,6 +65,37 @@ export default function renderAbout(): HTMLElement {
 
   benefits.append(benefitsTitle, benefitsGrid);
 
+  const developer = document.createElement("section");
+  developer.classList.add("about__developer");
+
+  const developerTitle = document.createElement("h2");
+  developerTitle.textContent = "ABOUT THE DEVELOPER";
+
+  const developerName = document.createElement("h3");
+  developerName.textContent = "Katrin";
+
+  const developerDescription = document.createElement("p");
+  developerDescription.textContent =
+    "Bookstore is an educational project developed as part of the RS School JavaScript course.";
+
+  const developerContribution = document.createElement("p");
+  developerContribution.textContent =
+    "Responsible for project planning, application architecture, UI development, shopping cart and checkout functionality, automated testing, CI/CD, and deployment.";
+
+  const githubLink = document.createElement("a");
+  githubLink.textContent = "GitHub profile →";
+  githubLink.href = "https://github.com/Kailuaa";
+  githubLink.target = "_blank";
+  githubLink.rel = "noopener noreferrer";
+
+  developer.append(
+    developerTitle,
+    developerName,
+    developerDescription,
+    developerContribution,
+    githubLink,
+  );
+
   const cta = document.createElement("section");
   cta.classList.add("about__cta");
 
@@ -80,7 +111,7 @@ export default function renderAbout(): HTMLElement {
   });
 
   cta.append(ctaTitle, catalogButton);
-  page.append(hero, benefits, cta);
+  page.append(hero, benefits, developer, cta);
 
   return page;
 }
