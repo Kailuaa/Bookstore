@@ -10,7 +10,7 @@ export const books: IBook[] = [
     price: 14.99,
     rating: 4.8,
     stock: 12,
-    image: "/images/1984.jpg",
+    image: "/images/1.png",
     genre: "Dystopian",
   },
   {
@@ -22,7 +22,7 @@ export const books: IBook[] = [
     price: 12.99,
     rating: 4.5,
     stock: 8,
-    image: "/images/the-great-gatsby.jpg",
+    image: "/images/2.png",
     genre: "Classic",
   },
   {
@@ -34,7 +34,7 @@ export const books: IBook[] = [
     price: 15.5,
     rating: 4.9,
     stock: 15,
-    image: "/images/to-kill-a-mockingbird.jpg",
+    image: "/images/3.png",
     genre: "Classic",
   },
   {
@@ -46,7 +46,7 @@ export const books: IBook[] = [
     price: 11.99,
     rating: 4.7,
     stock: 10,
-    image: "/images/pride-and-prejudice.jpg",
+    image: "/images/4.png",
     genre: "Romance",
   },
   {
@@ -58,7 +58,7 @@ export const books: IBook[] = [
     price: 18.99,
     rating: 4.9,
     stock: 20,
-    image: "/images/the-hobbit.jpg",
+    image: "/images/5.png",
     genre: "Fantasy",
   },
   {
@@ -70,7 +70,7 @@ export const books: IBook[] = [
     price: 21.99,
     rating: 4.9,
     stock: 9,
-    image: "/images/the-fellowship-of-the-ring.jpg",
+    image: "/images/6.png",
     genre: "Fantasy",
   },
   {
@@ -82,7 +82,7 @@ export const books: IBook[] = [
     price: 19.99,
     rating: 4.8,
     stock: 14,
-    image: "/images/dune.jpg",
+    image: "/images/7.png",
     genre: "Science Fiction",
   },
   {
@@ -94,7 +94,7 @@ export const books: IBook[] = [
     price: 13.99,
     rating: 4.6,
     stock: 11,
-    image: "/images/fahrenheit-451.jpg",
+    image: "/images/8.png",
     genre: "Dystopian",
   },
   {
@@ -106,7 +106,7 @@ export const books: IBook[] = [
     price: 14.5,
     rating: 4.5,
     stock: 7,
-    image: "/images/brave-new-world.jpg",
+    image: "/images/9.png",
     genre: "Dystopian",
   },
   {
@@ -118,7 +118,7 @@ export const books: IBook[] = [
     price: 12.5,
     rating: 4.3,
     stock: 6,
-    image: "/images/the-catcher-in-the-rye.jpg",
+    image: "/images/10.png",
     genre: "Classic",
   },
   {
@@ -130,7 +130,7 @@ export const books: IBook[] = [
     price: 16.99,
     rating: 4.5,
     stock: 18,
-    image: "/images/the-silent-patient.jpg",
+    image: "/images/11.png",
     genre: "Thriller",
   },
   {
@@ -142,7 +142,7 @@ export const books: IBook[] = [
     price: 17.5,
     rating: 4.6,
     stock: 13,
-    image: "/images/gone-girl.jpg",
+    image: "/images/12.png",
     genre: "Thriller",
   },
   {
@@ -154,7 +154,7 @@ export const books: IBook[] = [
     price: 13.5,
     rating: 4.6,
     stock: 22,
-    image: "/images/the-alchemist.jpg",
+    image: "/images/13.png",
     genre: "Fiction",
   },
   {
@@ -166,7 +166,7 @@ export const books: IBook[] = [
     price: 17.99,
     rating: 4.4,
     stock: 16,
-    image: "/images/the-midnight-library.jpg",
+    image: "/images/14.png",
     genre: "Fiction",
   },
   {
@@ -178,7 +178,7 @@ export const books: IBook[] = [
     price: 22.99,
     rating: 4.8,
     stock: 25,
-    image: "/images/atomic-habits.jpg",
+    image: "/images/15.png",
     genre: "Non-Fiction",
   },
   {
@@ -190,7 +190,7 @@ export const books: IBook[] = [
     price: 24.99,
     rating: 4.7,
     stock: 10,
-    image: "/images/sapiens.jpg",
+    image: "/images/16.png",
     genre: "Non-Fiction",
   },
   {
@@ -202,7 +202,7 @@ export const books: IBook[] = [
     price: 19.5,
     rating: 4.7,
     stock: 17,
-    image: "/images/the-psychology-of-money.jpg",
+    image: "/images/17.png",
     genre: "Non-Fiction",
   },
   {
@@ -214,7 +214,7 @@ export const books: IBook[] = [
     price: 18.5,
     rating: 4.8,
     stock: 12,
-    image: "/images/the-martian.jpg",
+    image: "/images/18.png",
     genre: "Science Fiction",
   },
   {
@@ -226,7 +226,7 @@ export const books: IBook[] = [
     price: 23.99,
     rating: 4.9,
     stock: 19,
-    image: "/images/project-hail-mary.jpg",
+    image: "/images/19.png",
     genre: "Science Fiction",
   },
   {
@@ -238,7 +238,7 @@ export const books: IBook[] = [
     price: 20.99,
     rating: 4.8,
     stock: 8,
-    image: "/images/the-name-of-the-wind.jpg",
+    image: "/images/20.png",
     genre: "Fantasy",
   },
 ];
